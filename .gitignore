@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Datasets & MXNet RecordIO
+*.rec
+*.idx
+*.lst
+*.bin
+data/
+datasets/
+
+# Extracted features, eigenvalues & intermediate stats
+*.npy
+*.npz
+*_freq.txt
+intra_var.txt
+train_labels.txt
+
+# Model weights & checkpoints
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
+*.params
+weights/
+checkpoints/
+models/
+
+# Logs & outputs
+logs/
+output/
+outputs/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
